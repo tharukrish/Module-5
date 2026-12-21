@@ -100,5 +100,6 @@ Name: Kumar
 Age: 30
 Patient ID: P101
 Disease: Fever
-#Result
+
+##Result
 Thus, the Python program to demonstrate hierarchical inheritance using the base class Details and derived classes Employee and Patient was successfully executed.
